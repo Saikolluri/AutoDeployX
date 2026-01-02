@@ -1,0 +1,6 @@
+========== Installing system dependencies ==========
+sudo: yum: command not found
+sudo: yum: command not found
+Dependency installation failed
+========== Installing system dependencies ==========
+macOS detected. Skipping yum-based dependency installation.

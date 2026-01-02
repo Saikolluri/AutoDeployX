@@ -1,0 +1,8 @@
+========== Installing Docker ==========
+Docker already installed
+sudo: systemctl: command not found
+sudo: systemctl: command not found
+sudo: usermod: command not found
+Docker installation and setup completed
+========== Installing Docker ==========
+macOS detected. Docker Desktop should be used manually.
